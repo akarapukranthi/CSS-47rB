@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent > h1{
+            color: lightcoral;
+            background-color: lightgreen;
+        }
+        .sub-container1 > #king{
+            color: red;
+        }
+        .sub-container > .sub-container1 > p{
+            color: blue;
+        }
+        .parent p{
+            background-color: lightseagreen;
+        }
+        h1+h2{
+            color: blue;
+        }
+        h1 ~ h3{
+            background-color: blanchedalmond;
+        }
+        h3+h4{
+            color: burlywood;
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+      <h1>Pegion</h1>  
+      <h2>gorilla</h2>
+      <h3>kookoo</h3>
+      <h4>kingkong</h4>
+      <div class="sub-container">
+         <p>Parrot</p>
+         <p>Eagle</p>
+         <div class="sub-container1">
+            <p id="king">KingFisher</p>
+            <p>Tiger</p>
+         </div>
+      </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: green;
+            border-radius: 50%;
+            animation-name: square;
+            animation-duration: 3s;
+            animation-delay: 2s;
+            animation-iteration-count: infinite;
+            animation-timing-function: ease-in;
+            position: relative;
+
+        }
+        @keyframes square{
+            0%{
+                top: 100px;
+                left: 200px;
+                background-color: red;
+            }
+            25%{
+                top: 200px;
+                left: 400px;
+                background-color: blue;
+            }
+            50%{
+                top: 500px;
+                left: 50px;
+                background-color: pink;
+            }
+            100%{
+                top: 0;
+                left: 0;
+                background-color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>

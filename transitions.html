@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transitions</title>
+    <style>
+        div{
+            width: 200px;
+            height: 200px;
+            background-color: blueviolet;
+            /* transition-property: all;
+            transition-delay: 1s;
+            transition-duration: 2s;
+            transition-timing-function: steps(5); */
+            transition: all 2s ease-in 1s;
+        }
+        div:hover{
+            width: 400px;
+            height: 400px;
+            background-color: lightpink;
+        }
+    </style>
+</head>
+<body>
+    <div></div>
+</body>
+</html>
